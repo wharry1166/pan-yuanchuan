@@ -312,7 +312,7 @@
           <p>2021 年秋天，我们的潘哥拖着行李箱走进了大学校门。那天天气很好，阳光透过树荫洒在迎新大道上，到处都是举着牌子的学长学姐。</p>
           <p>刚来南昌的时候宿舍还只有两个人，我相信潘哥永远忘不了王哥喊的口令以及三食堂吃出来的那只蟑螂。</p>
         `,
-        defaultImages: ['assets/images/events/大学入学.jpg']
+        defaultImages: ['assets/images/events/university.jpg']
       },
       '2021-2': {
         year: '2021',
@@ -321,7 +321,7 @@
         content: `
           <p>关于这件事，我相信我不用介绍太多，看得到这个网站的各位大概率都是"拼多多现金红包已到账的见证者"，我们至今仍然不知道潘哥的现金红包拿到了多少钱。</p>
         `,
-        defaultImages: ['assets/images/events/拼多多现金红包已到账.jpg']
+        defaultImages: ['assets/images/events/pdd-redpacket.jpg']
       },
       '2022-1': {
         year: '2022',
@@ -350,7 +350,7 @@
         content: `
           <p>大概是潘哥开始死磕初会之前的时间，他霸占了我的switch，大半夜会因为搞到一把大剑很开心的给我发微信，现在想想那种很纯粹的因为游戏带来的开心好像也慢慢开始找不到了。</p>
         `,
-        defaultImages: ['assets/images/events/塞尔达传说.jpg']
+        defaultImages: ['assets/images/events/zelda.jpg']
       },
       '2024-1': {
         year: '2024',
@@ -371,8 +371,8 @@
           <p>具体七七八八的就不写了，放两段各位自己感受。</p>
         `,
         defaultImages: [
-          'assets/images/events/唱歌视频1.mp4',
-          'assets/images/events/唱歌视频2.mp4'
+          'assets/images/events/singing1.mp4',
+          'assets/images/events/singing2.mp4'
         ]
       },
       '2025-2': {
@@ -383,13 +383,13 @@
           <p>这次是我带潘哥去的福州，想着带他玩几天呢，结果潘哥抽到了盲审，在我家熬了三个通宵…</p>
         `,
         defaultImages: [
-          'assets/images/events/25年福州 (1).jpg',
-          'assets/images/events/25年福州 (2).jpg',
-          'assets/images/events/25年福州 (3).jpg',
-          'assets/images/events/25年福州 (4).jpg',
-          'assets/images/events/25年福州 (5).jpg',
-          'assets/images/events/25年福州 (6).jpg',
-          'assets/images/events/25年福州 (7).jpg'
+          'assets/images/events/fuzhou (1).jpg',
+          'assets/images/events/fuzhou (2).jpg',
+          'assets/images/events/fuzhou (3).jpg',
+          'assets/images/events/fuzhou (4).jpg',
+          'assets/images/events/fuzhou (5).jpg',
+          'assets/images/events/fuzhou (6).jpg',
+          'assets/images/events/fuzhou (7).jpg'
         ]
       },
       '2025-3': {
@@ -400,13 +400,13 @@
           <p>全程心里都飘着一首歌"又到凤凰花朵开放的时候"，虽然每天看起来其乐融融，但是故事的最后是一抹离别的灰色，发生了很多事，吃了很多顿好的，后来遇到阳光明媚的午后总会觉得仿佛还在学校马上就要一起去吃饭，想起来要拍一张照片留念。</p>
         `,
         defaultImages: [
-          'assets/images/events/毕业照片 (1).png',
-          'assets/images/events/毕业照片 (2).png',
-          'assets/images/events/毕业照片 (3).png',
-          'assets/images/events/毕业照片 (4).png',
-          'assets/images/events/毕业照片 (5).png',
-          'assets/images/events/毕业照片 (6).png',
-          'assets/images/events/毕业照片 (7).png'
+          'assets/images/events/graduation (1).png',
+          'assets/images/events/graduation (2).png',
+          'assets/images/events/graduation (3).png',
+          'assets/images/events/graduation (4).png',
+          'assets/images/events/graduation (5).png',
+          'assets/images/events/graduation (6).png',
+          'assets/images/events/graduation (7).png'
         ]
       },
     };
@@ -503,7 +503,7 @@
       }
 
       // ---- 导入默认图片(首次访问时) ----
-      const IMPORTED_FLAG = 'pan_defaults_imported_' + eventKey;
+      const IMPORTED_FLAG = 'pan_def_v2_' + eventKey;
 
       async function importDefaults() {
         const defaults = event.defaultImages;
