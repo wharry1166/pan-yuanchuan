@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>潘元川</title>
+  <meta name="description" content="潘元川 - 个人主页 · 记录大学成长与点滴。" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="潘元川" />
+  <meta property="og:description" content="个人主页 · 记录大学成长与点滴。" />
+  <meta property="og:type" content="website" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="潘元川" />
+  <meta name="twitter:description" content="个人主页 · 记录大学成长与点滴。" />
+  <!-- Critical CSS inline: prevent white flash -->
+  <style>
+    html, body { background: #0a0a0a; margin: 0; }
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 20px 40px; }
+  </style>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: preconnect + async load -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+</head>
+<body>
+  <!-- Shared components slot -->
+  <div id="cursor-slot"></div>
+  <div id="nav-slot"></div>
+
+  <!-- Particle background -->
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/images/背景图2.jpg" alt="" class="hero-bg-img" fetchpriority="high" decoding="async" width="2400" height="1600" />
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-name">
+          <span class="hero-name-line">潘</span>
+          <span class="hero-name-line hero-name-accent">元川</span>
+        </h1>
+        <p class="hero-tagline" id="hero-tagline"></p>
+        <div class="hero-cta">
+          <div class="btn-magnetic">
+            <a href="#about" class="btn-primary"><span>Explore</span><span class="btn-arrow"> ↓</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2 class="section-title" id="about-title">看看那四年</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Year tabs -->
+      <div class="year-tabs animate-on-scroll">
+        <button class="year-tab active" data-year="2021">2021</button>
+        <button class="year-tab" data-year="2022">2022</button>
+        <button class="year-tab" data-year="2023">2023</button>
+        <button class="year-tab" data-year="2024">2024</button>
+        <button class="year-tab" data-year="2025">2025</button>
+      </div>
+
+      <!-- Year panels -->
+      <div class="year-panels">
+        <!-- 2021 -->
+        <div class="year-panel active" data-year="2021">
+          <h3 class="panel-year">2021</h3>
+          <ul class="event-list">
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2021&n=1" class="event-content">
+                <h4 class="event-name">进入大学</h4>
+                <p class="event-desc">全新的旅程开始了</p>
+              </a>
+            </li>
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2021&n=2" class="event-content">
+                <h4 class="event-name">拼多多现金红包已到账</h4>
+                <p class="event-desc">点击查看详情</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- 2022 -->
+        <div class="year-panel" data-year="2022">
+          <h3 class="panel-year">2022</h3>
+          <ul class="event-list">
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2022&n=1" class="event-content">
+                <h4 class="event-name">疫情隔离</h4>
+                <p class="event-desc">那段特殊的日子</p>
+              </a>
+            </li>
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2022&n=2" class="event-content">
+                <h4 class="event-name">南昌丁俊晖的诞生</h4>
+                <p class="event-desc">点击查看详情</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- 2023 -->
+        <div class="year-panel" data-year="2023">
+          <h3 class="panel-year">2023</h3>
+          <ul class="event-list">
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2023&n=1" class="event-content">
+                <h4 class="event-name">入坑塞尔达传说</h4>
+                <p class="event-desc">海拉鲁大陆的冒险开始了</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- 2024 -->
+        <div class="year-panel" data-year="2024">
+          <h3 class="panel-year">2024</h3>
+          <ul class="event-list">
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2024&n=1" class="event-content">
+                <h4 class="event-name">去了趟福州</h4>
+                <p class="event-desc">有福之州 · 旅行记录</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- 2025 -->
+        <div class="year-panel" data-year="2025">
+          <h3 class="panel-year">2025</h3>
+          <ul class="event-list">
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2025&n=1" class="event-content">
+                <h4 class="event-name">歌神的诞生</h4>
+                <p class="event-desc">点击查看详情</p>
+              </a>
+            </li>
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2025&n=2" class="event-content">
+                <h4 class="event-name">又去了一次福州</h4>
+                <p class="event-desc">点击查看详情</p>
+              </a>
+            </li>
+            <li class="event-item">
+              <span class="event-dot"></span>
+              <a href="event.html?y=2025&n=3" class="event-content">
+                <h4 class="event-name">毕业</h4>
+                <p class="event-desc">凤凰花开的路口</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section-dark" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <h2 class="section-title" id="contact-title">Get In Touch</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card" data-href="mailto:panyuanchuan@xiaomi.com">
+          <div class="contact-icon" aria-hidden="true">⟶</div>
+          <div>
+            <h4>Email</h4>
+            <p>panyuanchuan@xiaomi.com</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">⟶</div>
+          <div>
+            <h4>Location</h4>
+            <p>南昌</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <span class="social-link">微信：C2740505947</span>
+        <span class="social-link">QQ：2740505947</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <div id="footer-slot"></div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/about-tabs.js"></script>
+  <script src="js/hero-typewriter.js"></script>
+  <script src="js/button-effects.js"></script>
+  <script src="js/smooth-scroll.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/scroll-reveal.js"></script>
+</body>
+</html>
